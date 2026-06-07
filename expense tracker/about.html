@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About – WealthFlow</title>
+    <meta name="description"
+        content="Learn about WealthFlow – the smart personal expense tracker built for financial clarity." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/about.css" />
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">
+            <div class="brand-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                    <path d="M2 17l10 5 10-5" />
+                    <path d="M2 12l10 5 10-5" />
+                </svg>
+            </div>
+            <span class="brand-name">WealthFlow</span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="nav-link" id="nav-home">Home</a></li>
+            <li><a href="dashboard.html" class="nav-link" id="nav-dashboard">Dashboard</a></li>
+            <li><a href="transactions.html" class="nav-link" id="nav-transactions">Transactions</a></li>
+            <li><a href="reports.html" class="nav-link" id="nav-reports">Reports</a></li>
+            <li><a href="about.html" class="nav-link active" id="nav-about">About</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle" title="Toggle theme">
+                <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <circle cx="12" cy="12" r="5" />
+                    <line x1="12" y1="1" x2="12" y2="3" />
+                    <line x1="12" y1="21" x2="12" y2="23" />
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                    <line x1="1" y1="12" x2="3" y2="12" />
+                    <line x1="21" y1="12" x2="23" y2="12" />
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                </svg>
+                <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                </svg>
+            </button>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="about-main">
+        <!-- Hero -->
+        <section class="about-hero">
+            <div class="about-hero-orbs">
+                <div class="orb orb-1"></div>
+                <div class="orb orb-2"></div>
+            </div>
+            <div class="about-hero-content">
+                <div class="hero-badge">About WealthFlow</div>
+                <h1 class="page-title">Built for <span class="gradient-text">Financial Clarity</span></h1>
+                <p class="about-lead">WealthFlow is a smart, beautiful expense tracker that lives entirely in your
+                    browser
+                    — no accounts, no servers, no subscriptions. Just pure financial awareness.</p>
+            </div>
+        </section>
+
+        <!-- Mission -->
+        <section class="about-section container" id="mission">
+            <div class="about-mission glass-card">
+                <div class="mission-icon">
+                    <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10" />
+                        <circle cx="12" cy="12" r="6" />
+                        <circle cx="12" cy="12" r="2" />
+                    </svg>
+                </div>
+                <div class="mission-content">
+                    <h2>Our Mission</h2>
+                    <p>We believe financial awareness shouldn't require complex apps, monthly fees, or sharing your data
+                        with anyone. WealthFlow gives you the tools to understand your spending patterns, set savings
+                        goals, and make smarter financial decisions — all stored securely on your own device.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Stack -->
+        <section class="about-section container" id="tech">
+            <div class="section-header">
+                <span class="section-badge">Technology</span>
+                <h2 class="section-title">Built With <span class="gradient-text">Modern Tech</span></h2>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-card glass-card" id="tech-html">
+                    <div class="tech-icon" style="background: linear-gradient(135deg, #e34c26, #f06529)">HTML5</div>
+                    <h4>HTML5</h4>
+                    <p>Semantic, accessible markup for structure</p>
+                </div>
+                <div class="tech-card glass-card" id="tech-css">
+                    <div class="tech-icon" style="background: linear-gradient(135deg, #264de4, #2965f1)">CSS3</div>
+                    <h4>CSS3</h4>
+                    <p>Custom properties, animations & glassmorphism</p>
+                </div>
+                <div class="tech-card glass-card" id="tech-js">
+                    <div class="tech-icon" style="background: linear-gradient(135deg, #f0db4f, #f7e018)">JS</div>
+                    <h4>JavaScript</h4>
+                    <p>Vanilla JS for all app logic and interactions</p>
+                </div>
+                <div class="tech-card glass-card" id="tech-chartjs">
+                    <div class="tech-icon" style="background: linear-gradient(135deg, #FF6384, #ff9f40)">Ch.js</div>
+                    <h4>Chart.js</h4>
+                    <p>Beautiful interactive charts and graphs</p>
+                </div>
+                <div class="tech-card glass-card" id="tech-storage">
+                    <div class="tech-icon" style="background: linear-gradient(135deg, #10B981, #34d399)">LS</div>
+                    <h4>LocalStorage</h4>
+                    <p>All data stored locally — 100% private</p>
+                </div>
+                <div class="tech-card glass-card" id="tech-fonts">
+                    <div class="tech-icon" style="background: linear-gradient(135deg, #8B5CF6, #a78bfa)">Aa</div>
+                    <h4>Google Fonts</h4>
+                    <p>Inter typeface for premium typography</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features List -->
+        <section class="about-section container" id="feature-list">
+            <div class="section-header">
+                <span class="section-badge">Features</span>
+                <h2 class="section-title">What's <span class="gradient-text">Included</span></h2>
+            </div>
+            <div class="features-checklist glass-card">
+                <div class="checklist-col">
+                    <div class="check-item" id="chk-income"><span class="check-icon">✓</span> Add income transactions
+                    </div>
+                    <div class="check-item" id="chk-expense"><span class="check-icon">✓</span> Add expense transactions
+                    </div>
+                    <div class="check-item" id="chk-delete"><span class="check-icon">✓</span> Delete transactions</div>
+                    <div class="check-item" id="chk-balance"><span class="check-icon">✓</span> Auto balance calculation
+                    </div>
+                    <div class="check-item" id="chk-categories"><span class="check-icon">✓</span> 7 expense categories
+                    </div>
+                    <div class="check-item" id="chk-dates"><span class="check-icon">✓</span> Date tracking per
+                        transaction</div>
+                </div>
+                <div class="checklist-col">
+                    <div class="check-item" id="chk-charts"><span class="check-icon">✓</span> Pie & bar charts
+                        (Chart.js)</div>
+                    <div class="check-item" id="chk-dark"><span class="check-icon">✓</span> Dark / Light mode toggle
+                    </div>
+                    <div class="check-item" id="chk-monthly"><span class="check-icon">✓</span> Monthly summary reports
+                    </div>
+                    <div class="check-item" id="chk-search"><span class="check-icon">✓</span> Search & filter
+                        transactions</div>
+                    <div class="check-item" id="chk-responsive"><span class="check-icon">✓</span> Fully responsive
+                        mobile design</div>
+                    <div class="check-item" id="chk-storage"><span class="check-icon">✓</span> LocalStorage persistence
+                    </div>
+                </div>
+                <div class="checklist-col">
+                    <div class="check-item" id="chk-toast"><span class="check-icon">✓</span> Toast notifications</div>
+                    <div class="check-item" id="chk-animated"><span class="check-icon">✓</span> Animated cards & UI
+                    </div>
+                    <div class="check-item" id="chk-glass"><span class="check-icon">✓</span> Glassmorphism design</div>
+                    <div class="check-item" id="chk-progress"><span class="check-icon">✓</span> Progress bars</div>
+                    <div class="check-item" id="chk-donut"><span class="check-icon">✓</span> Circular donut charts</div>
+                    <div class="check-item" id="chk-private"><span class="check-icon">✓</span> 100% private,
+                        offline-ready</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact / Developer -->
+        <section class="about-section container" id="contact">
+            <div class="contact-card glass-card">
+                <div class="contact-orb"></div>
+                <h2>Get In Touch</h2>
+                <p>Have suggestions or feedback? We'd love to hear from you.</p>
+                <form class="contact-form" id="contact-form" onsubmit="handleContact(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contact-name">Your Name</label>
+                            <input type="text" id="contact-name" class="form-input" placeholder="Sarath G" />
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Email Address</label>
+                            <input type="email" id="contact-email" class="form-input" placeholder="you@example.com" />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-message">Message</label>
+                        <textarea id="contact-message" class="form-input" rows="4"
+                            placeholder="Your feedback or suggestions..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" id="contact-submit">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13" />
+                            <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                        </svg>
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="nav-brand">
+                        <div class="brand-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                                <path d="M2 17l10 5 10-5" />
+                                <path d="M2 12l10 5 10-5" />
+                            </svg>
+                        </div>
+                        <span class="brand-name">FinFlow</span>
+                    </div>
+                    <p>Smart personal finance tracking for everyone.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="dashboard.html">Dashboard</a>
+                    <a href="transactions.html">Transactions</a>
+                    <a href="reports.html">Reports</a>
+                    <a href="about.html">About</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 FinFlow. Built with ❤️ for financial freedom.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="toast-container" class="toast-container"></div>
+    <script src="js/storage.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/about.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,153 @@
+.report-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.report-stat-card {
+    padding: 24px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(16px);
+}
+
+.rsc-label {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.rsc-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.reports-charts-row,
+.charts-row {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 24px;
+}
+
+.chart-card {
+    padding: 24px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(16px);
+}
+
+.chart-container,
+.chart-container-tall {
+    position: relative;
+    height: 350px;
+}
+
+.category-stats-list {
+    margin-top: 20px;
+}
+
+.report-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.report-table th,
+.report-table td {
+    padding: 14px;
+    text-align: left;
+}
+
+.report-table tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* LIGHT MODE */
+
+body[data-theme="light"] {
+    background: #f5f7fb;
+    color: #111827;
+}
+
+
+
+/* Navbar */
+
+body[data-theme="light"] .navbar {
+    background: rgba(255, 255, 255, 0.85);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+
+
+/* Navigation Links */
+
+body[data-theme="light"] .nav-links a {
+    color: #111827;
+}
+
+
+
+/* Cards */
+
+body[data-theme="light"] .hero-card,
+body[data-theme="light"] .feature-card,
+body[data-theme="light"] .stat-card,
+body[data-theme="light"] .chart-card,
+body[data-theme="light"] .report-stat-card,
+body[data-theme="light"] .transaction-item,
+body[data-theme="light"] .about-card,
+body[data-theme="light"] .balance-box {
+    background: rgba(255, 255, 255, 0.9);
+    color: #111827;
+}
+
+
+
+/* Paragraph Text */
+
+body[data-theme="light"] p,
+body[data-theme="light"] .hero-subtitle,
+body[data-theme="light"] .tx-info p,
+body[data-theme="light"] .rsc-label {
+    color: #4b5563;
+}
+
+
+
+/* Buttons */
+
+body[data-theme="light"] .theme-toggle {
+    background: rgba(0, 0, 0, 0.06);
+    color: #111827;
+}
+
+
+
+/* Inputs */
+
+body[data-theme="light"] input,
+body[data-theme="light"] select,
+body[data-theme="light"] textarea {
+    background: white;
+    color: #111827;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+
+
+/* Tables */
+
+body[data-theme="light"] table {
+    color: #111827;
+}
+
+
+
+/* Modal */
+
+body[data-theme="light"] .transaction-modal {
+    background: rgba(255, 255, 255, 0.98);
+    color: #111827;
+}

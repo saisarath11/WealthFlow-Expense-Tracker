@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WealthFlow – Smart Expense Tracker</title>
+    <meta name="description"
+        content="WealthFlow is a modern personal finance and expense management system. Track income, expenses, and visualize your spending habits with beautiful charts." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/home.css" />
+</head>
+
+<body>
+    <!-- NAV -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">
+            <div class="brand-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                    <path d="M2 17l10 5 10-5" />
+                    <path d="M2 12l10 5 10-5" />
+                </svg>
+            </div>
+            <span class="brand-name">WealthFlow</span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="nav-link active" id="nav-home">Home</a></li>
+            <li><a href="dashboard.html" class="nav-link" id="nav-dashboard">Dashboard</a></li>
+            <li><a href="transactions.html" class="nav-link" id="nav-transactions">Transactions</a></li>
+            <li><a href="reports.html" class="nav-link" id="nav-reports">Reports</a></li>
+            <li><a href="about.html" class="nav-link" id="nav-about">About</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle" title="Toggle theme">
+                <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <circle cx="12" cy="12" r="5" />
+                    <line x1="12" y1="1" x2="12" y2="3" />
+                    <line x1="12" y1="21" x2="12" y2="23" />
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                    <line x1="1" y1="12" x2="3" y2="12" />
+                    <line x1="21" y1="12" x2="23" y2="12" />
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                </svg>
+                <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                </svg>
+            </button>
+            <a href="dashboard.html" class="btn btn-primary" id="get-started-nav">Get Started</a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-section">
+
+        <div class="container hero-content">
+
+            <div class="hero-text">
+
+                <span class="section-badge">
+                    Smart Financial Intelligence
+                </span>
+
+                <h1 class="hero-title">
+                    Take Control of Your
+                    <span class="gradient-text">
+                        Financial Future
+                    </span>
+                </h1>
+
+                <p class="hero-description">
+                    Track income and expenses, analyze spending
+                    patterns, and achieve your financial goals
+                    with beautiful insights — all stored locally
+                    on your device.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="transactions.html" class="btn btn-primary">
+                        ⚡ Start Tracking Free
+                    </a>
+
+                    <a href="reports.html" class="btn btn-secondary">
+                        View Demo Report →
+                    </a>
+
+                </div>
+
+
+                <div class="hero-stats">
+
+                    <div class="hero-card">
+                        <h3>100%</h3>
+                        <p>Private Data</p>
+                    </div>
+
+                    <div class="hero-card">
+                        <h3>7</h3>
+                        <p>Categories</p>
+                    </div>
+
+                    <div class="hero-card">
+                        <h3>∞</h3>
+                        <p>Transactions</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- FEATURES -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Features</span>
+                <h2 class="section-title">Everything You Need to<br /><span class="gradient-text">Manage Money
+                        Smartly</span>
+                </h2>
+                <p class="section-subtitle">Powerful tools designed to give you complete financial clarity in one place.
+                </p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" id="feature-track">
+                    <div class="feature-icon" style="--color: #6C63FF">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                        </svg>
+                    </div>
+                    <h3>Income & Expense Tracking</h3>
+                    <p>Log every transaction with category, date, and notes. Get a crystal-clear view of your cash flow.
+                    </p>
+                </div>
+                <div class="feature-card" id="feature-charts">
+                    <div class="feature-icon" style="--color: #F59E0B">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="18" y1="20" x2="18" y2="10" />
+                            <line x1="12" y1="20" x2="12" y2="4" />
+                            <line x1="6" y1="20" x2="6" y2="14" />
+                        </svg>
+                    </div>
+                    <h3>Interactive Charts</h3>
+                    <p>Visualize spending with pie charts and bar graphs. Powered by Chart.js for stunning visuals.</p>
+                </div>
+                <div class="feature-card" id="feature-categories">
+                    <div class="feature-icon" style="--color: #10B981">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="3" y="3" width="7" height="7" />
+                            <rect x="14" y="3" width="7" height="7" />
+                            <rect x="14" y="14" width="7" height="7" />
+                            <rect x="3" y="14" width="7" height="7" />
+                        </svg>
+                    </div>
+                    <h3>7 Smart Categories</h3>
+                    <p>Organize expenses into Food, Travel, Shopping, Education, Bills, Entertainment & Health.</p>
+                </div>
+                <div class="feature-card" id="feature-reports">
+                    <div class="feature-icon" style="--color: #EF4444">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                            <polyline points="14,2 14,8 20,8" />
+                            <line x1="16" y1="13" x2="8" y2="13" />
+                            <line x1="16" y1="17" x2="8" y2="17" />
+                        </svg>
+                    </div>
+                    <h3>Monthly Reports</h3>
+                    <p>Get detailed monthly summaries and track your spending trends over time.</p>
+                </div>
+                <div class="feature-card" id="feature-search">
+                    <div class="feature-icon" style="--color: #3B82F6">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="11" cy="11" r="8" />
+                            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                        </svg>
+                    </div>
+                    <h3>Search & Filter</h3>
+                    <p>Quickly find any transaction with powerful search and filter by date, category, or type.</p>
+                </div>
+                <div class="feature-card" id="feature-storage">
+                    <div class="feature-icon" style="--color: #8B5CF6">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <ellipse cx="12" cy="5" rx="9" ry="3" />
+                            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                        </svg>
+                    </div>
+                    <h3>Local Storage</h3>
+                    <p>All data saved locally in your browser. 100% private, no servers, no accounts needed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORIES SHOWCASE -->
+    <section class="categories-section" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Categories</span>
+                <h2 class="section-title">Organized Spending <span class="gradient-text">Insights</span></h2>
+            </div>
+            <div class="categories-showcase">
+                <div class="category-pill" id="cat-food">🍕 Food</div>
+                <div class="category-pill" id="cat-travel">✈️ Travel</div>
+                <div class="category-pill" id="cat-shopping">🛍️ Shopping</div>
+                <div class="category-pill" id="cat-education">📚 Education</div>
+                <div class="category-pill" id="cat-bills">💡 Bills</div>
+                <div class="category-pill" id="cat-entertainment">🎬 Entertainment</div>
+                <div class="category-pill" id="cat-health">❤️ Health</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="cta-section" id="cta">
+        <div class="container">
+            <div class="cta-card glass-card">
+                <div class="cta-orb"></div>
+                <h2>Ready to Take <span class="gradient-text">Financial Control?</span></h2>
+                <p>Start tracking your expenses today — it's free, private, and incredibly powerful.</p>
+                <a href="dashboard.html" class="btn btn-primary btn-lg" id="cta-button">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                    </svg>
+                    Launch Dashboard
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="nav-brand">
+                        <div class="brand-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                                <path d="M2 17l10 5 10-5" />
+                                <path d="M2 12l10 5 10-5" />
+                            </svg>
+                        </div>
+                        <span class="brand-name">WealthFlow</span>
+                    </div>
+                    <p>Smart personal finance tracking for everyone.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="dashboard.html">Dashboard</a>
+                    <a href="transactions.html">Transactions</a>
+                    <a href="reports.html">Reports</a>
+                    <a href="about.html">About</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 WealthFlow. Built with ❤️ for financial freedom.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="toast-container" class="toast-container"></div>
+    <script src="js/storage.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/home.js"></script>
+</body>
+
+</html>

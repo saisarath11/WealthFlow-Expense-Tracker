@@ -178,7 +178,7 @@ assets/images/
 
 # 👨‍💻 Author
 
-Developed by Sai
+Developed by sarath.g
 
 ---
 
